@@ -174,8 +174,9 @@ a:focus-visible {
 }
 
 .guide-card {
-  background: var(--card);
+  background: var(--accent-soft);
   border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
   border-radius: 10px;
   box-shadow: var(--shadow);
   padding: 1.15rem 1.25rem;

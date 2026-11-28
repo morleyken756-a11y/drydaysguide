@@ -4,15 +4,21 @@
    Mobile-first, no images, no scripts. */
 
 :root {
-  --ink: #1f2a33;
-  --muted: #5a6a75;
-  --bg: #f4f6f8;
+  --ink: #33302A;
+  --muted: #6B6455;
+  --bg: #FBF3E4;
   --card: #ffffff;
-  --line: #d8e0e6;
-  --accent: #2f5d8a;
-  --accent-dark: #234a6e;
-  --accent-soft: #e9f0f6;
-  --shadow: 0 1px 3px rgba(31, 42, 51, 0.08), 0 4px 14px rgba(31, 42, 51, 0.05);
+  --line: #E3D9C4;
+  --accent: #0E5A5E;
+  --accent-dark: #084144;
+  --accent-soft: #FDF1D3;
+  --gold: #E3A82B;
+  --gold-dark: #C9901F;
+  --gold-ink: #3D2C07;
+  --gold-light: #F2C14E;
+  --cream: #FBF3E4;
+  --cream-dim: #EAD9AE;
+  --shadow: 0 1px 3px rgba(51, 48, 42, 0.08), 0 4px 14px rgba(51, 48, 42, 0.05);
 }
 
 * {
@@ -45,9 +51,9 @@ h1, h2, h3, .site-name, nav, .guide-card p, footer {
 /* Header + nav */
 
 header {
-  background: var(--card);
-  border-bottom: 1px solid var(--line);
-  box-shadow: 0 1px 4px rgba(31, 42, 51, 0.05);
+  background: var(--accent);
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 1px 4px rgba(51, 48, 42, 0.12);
 }
 
 .site-name {
@@ -59,18 +65,18 @@ header {
 }
 
 .site-name a {
-  color: var(--accent);
+  color: var(--cream);
   text-decoration: none;
 }
 
 .site-tagline {
-  color: var(--muted);
+  color: var(--cream-dim);
   margin: 0 0 0.95rem;
   font-size: 1rem;
 }
 
 nav {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(251, 243, 228, 0.35);
   padding: 0.55rem 0 0.85rem;
 }
 
@@ -84,7 +90,7 @@ nav ul {
 }
 
 nav a {
-  color: var(--accent-dark);
+  color: var(--cream);
   text-decoration: none;
   font-size: 1rem;
   font-weight: 500;
@@ -95,12 +101,12 @@ nav a {
 
 nav a:hover,
 nav a:focus {
-  border-bottom-color: var(--accent);
+  border-bottom-color: var(--gold);
 }
 
 nav a[aria-current="page"] {
   font-weight: 700;
-  border-bottom-color: var(--accent);
+  border-bottom-color: var(--gold);
 }
 
 /* Main content */
@@ -114,14 +120,14 @@ h1 {
   line-height: 1.25;
   letter-spacing: -0.01em;
   margin: 0 0 1.05rem;
-  color: var(--ink);
+  color: var(--accent);
 }
 
 h2 {
   font-size: 1.35rem;
   line-height: 1.3;
   margin: 2.1rem 0 0.6rem;
-  color: var(--accent-dark);
+  color: var(--accent);
 }
 
 h3 {
@@ -144,7 +150,7 @@ li {
 }
 
 a {
-  color: var(--accent-dark);
+  color: var(--accent);
 }
 
 a:focus-visible {
@@ -154,7 +160,7 @@ a:focus-visible {
 
 .lede {
   font-size: 1.14rem;
-  color: #33424e;
+  color: #4A4436;
 }
 
 /* Guide cards on the homepage */
@@ -200,7 +206,7 @@ a:focus-visible {
 
 .note {
   background: var(--accent-soft);
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--gold);
   border-radius: 0 8px 8px 0;
   padding: 0.95rem 1.15rem;
   margin: 1.5rem 0;
@@ -251,9 +257,9 @@ th {
 /* Footer */
 
 footer {
-  border-top: 1px solid var(--line);
-  background: var(--card);
-  color: var(--muted);
+  border-top: 4px solid var(--gold);
+  background: var(--accent);
+  color: var(--cream);
   font-size: 0.93rem;
   line-height: 1.55;
   padding: 1.5rem 0 2.1rem;
@@ -264,7 +270,7 @@ footer p {
 }
 
 footer a {
-  color: var(--accent-dark);
+  color: var(--gold-light);
 }
 
 .disclaimer {
@@ -302,10 +308,10 @@ footer a {
 }
 
 .product-card {
-  --pc: var(--accent);
+  --pc: var(--gold);
   background: var(--card);
   border: 1px solid var(--line);
-  border-top: 6px solid var(--pc);
+  border-top: 6px solid var(--gold);
   border-radius: 10px;
   box-shadow: var(--shadow);
   padding: 1.05rem 1.2rem 1.2rem;
@@ -314,17 +320,17 @@ footer a {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-.pc-pullon  { --pc: #2f5d8a; }
-.pc-tab     { --pc: #3e7c6f; }
-.pc-liner   { --pc: #6e5a8e; }
-.pc-guard   { --pc: #54707e; }
-.pc-pad     { --pc: #8c6a4a; }
-.pc-samples { --pc: #234a6e; }
+.pc-pullon  { --pc: #F0C65C; }
+.pc-tab     { --pc: #8FBDB8; }
+.pc-liner   { --pc: #B9C7A5; }
+.pc-guard   { --pc: #E3AC8B; }
+.pc-pad     { --pc: #D9B380; }
+.pc-samples { --pc: #C9BBA3; }
 
 .product-chip {
   align-self: flex-start;
   background: var(--pc);
-  color: #ffffff;
+  color: var(--ink);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.07em;
@@ -359,8 +365,8 @@ footer a {
   margin-top: auto;
   display: block;
   text-align: center;
-  background: var(--accent);
-  color: #ffffff;
+  background: var(--gold);
+  color: var(--gold-ink);
   font-weight: 600;
   font-size: 0.98rem;
   text-decoration: none;
@@ -370,7 +376,7 @@ footer a {
 
 .product-btn:hover,
 .product-btn:focus {
-  background: var(--accent-dark);
+  background: var(--gold-dark);
   text-decoration: none;
 }
 
